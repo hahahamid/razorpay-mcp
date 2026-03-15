@@ -1,0 +1,8 @@
+src/
+test/
+tsup.config.ts
+tsconfig.json
+*.test.ts
+.env
+.env.*
+.gitignore
