@@ -1,5 +1,5 @@
 {
-  "name": "razorpay-mcp",
+  "name": "@hahahamid/razorpay-mcp",
   "version": "1.0.0",
   "description": "MCP server for the Razorpay API — payments, orders, refunds, settlements",
   "type": "module",
