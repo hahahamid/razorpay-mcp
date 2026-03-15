@@ -1,4 +1,4 @@
-# @hahahamid/razorpay-mcp
+# rzp-mcp
 
 An [MCP (Model Context Protocol)](https://modelcontextprotocol.io) server that exposes the Razorpay API as tools for Claude and other LLM clients. Interact with your Razorpay account using natural language.
 
@@ -44,7 +44,7 @@ Add this to your Claude Desktop config file:
   "mcpServers": {
     "razorpay": {
       "command": "npx",
-      "args": ["-y", "@hahahamid/razorpay-mcp"],
+      "args": ["-y", "rzp-mcp"],
       "env": {
         "RAZORPAY_KEY_ID": "rzp_test_xxxxxxxxxxxx",
         "RAZORPAY_KEY_SECRET": "your_secret_here"
@@ -61,7 +61,7 @@ Restart Claude Desktop. You should see the Razorpay tools available.
 For remote/web clients, run in HTTP mode:
 
 ```bash
-RAZORPAY_KEY_ID=rzp_test_xxx RAZORPAY_KEY_SECRET=yyy npx @hahahamid/razorpay-mcp http
+RAZORPAY_KEY_ID=rzp_test_xxx RAZORPAY_KEY_SECRET=yyy npx rzp-mcp http
 ```
 
 This starts:

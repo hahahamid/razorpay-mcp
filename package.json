@@ -1,10 +1,10 @@
 {
-  "name": "@hahahamid/razorpay-mcp",
+  "name": "rzp-mcp",
   "version": "1.0.0",
   "description": "MCP server for the Razorpay API — payments, orders, refunds, settlements",
   "type": "module",
   "bin": {
-    "razorpay-mcp": "./dist/index.js"
+    "rzp-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
